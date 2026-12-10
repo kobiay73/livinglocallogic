@@ -93,7 +93,11 @@ include('header.php');
             <div class="relative flex gap-5 md:gap-8">
                 <div class="stop-line"></div>
                 <div class="flex-shrink-0 w-12 h-12 rounded-full glass border border-[#c5a059]/40 flex items-center justify-center text-lg relative z-10">🏪</div>
-                <div class="glass rounded-2xl p-6 md:p-8 flex-1">
+                <div class="glass rounded-2xl overflow-hidden flex-1 md:flex">
+                    <div class="h-72 md:h-auto md:w-2/5 md:min-h-[340px] flex-shrink-0">
+                        <img src="chef-tak-market.jpg" alt="Chef Lee Tak buying from a vendor at a local market stall" loading="lazy" class="w-full h-full object-cover object-[50%_30%]">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col justify-center">
                     <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-2">Stop 1 · Morning</p>
                     <h3 class="text-2xl font-bold mb-3">The local market</h3>
                     <p class="text-slate-400 font-light leading-relaxed mb-5">Walk the stalls with a chef beside you. Meet the vendors, see what's in season, learn how locals choose their ingredients, and taste as you go.</p>
@@ -101,6 +105,7 @@ include('header.php');
                         <span class="text-xs bg-white/5 border border-white/10 rounded-full px-3 py-1 text-slate-400">🥬 Seasonal produce</span>
                         <span class="text-xs bg-white/5 border border-white/10 rounded-full px-3 py-1 text-slate-400">🍢 Tastings</span>
                         <span class="text-xs bg-white/5 border border-white/10 rounded-full px-3 py-1 text-slate-400">🗣️ Meet the vendors</span>
+                    </div>
                     </div>
                 </div>
             </div>
