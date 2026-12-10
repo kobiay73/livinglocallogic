@@ -89,11 +89,11 @@
                     </div>
                     <div class="flex gap-3">
                         <span class="text-white font-semibold w-24 flex-shrink-0">Location</span>
-                        <span>Yangsan-si, Gyeongsangnam-do, Republic of Korea</span>
+                        <span>Dong-gu, Busan, Republic of Korea</span>
                     </div>
                     <div class="flex gap-3">
                         <span class="text-white font-semibold w-24 flex-shrink-0">Address</span>
-                        <span>30, Dongjung 6-gil, Mulgeum-eup, Yangsan-si, 50597, F2</span>
+                        <span>19 Jwacheon-ro, Dong-gu, Busan</span>
                     </div>
                     <div class="flex gap-3">
                         <span class="text-white font-semibold w-24 flex-shrink-0">Email</span>
