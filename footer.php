@@ -86,7 +86,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                     </svg>
-                    <span>경상남도 양산시 물금읍 동중6길 30 &nbsp;·&nbsp; 30, Dongjung 6-gil, Mulgeum-eup, Yangsan-si, Republic of Korea 50597, F2</span>
+                    <span>부산광역시 동구 좌천로 19 &nbsp;·&nbsp; 19 Jwacheon-ro, Dong-gu, Busan, Republic of Korea</span>
                 </div>
                 <div class="flex items-center gap-2 flex-shrink-0">
                     <svg class="h-3.5 w-3.5 text-[#c5a059] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -98,7 +98,7 @@
 
             <!-- Copyright -->
             <div class="text-center text-[10px] text-slate-600 uppercase tracking-widest mt-8">
-                &copy; 2026 Living Local Logic | Yangsan, South Korea
+                &copy; 2026 Living Local Logic | Busan, South Korea
             </div>
 
         </div>
