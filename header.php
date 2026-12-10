@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Living Local Logic | The Logic of Korean Mastery</title>
+    <title><?php echo isset($pageTitle) ? htmlspecialchars($pageTitle) : 'Living Local Logic | The Logic of Korean Mastery'; ?></title>
+<?php if (isset($pageDescription)): ?>
+    <meta name="description" content="<?php echo htmlspecialchars($pageDescription); ?>">
+<?php endif; ?>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -44,6 +47,7 @@
             <a href="index.php#chef" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Chef Lee Tak</a>
             <a href="index.php#tracks" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Syllabus</a>
             <a href="experiences.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Experiences</a>
+            <a href="food-tour.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Food Tour</a>
             <a href="partners.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Partners</a>
             <a href="who-we-are.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Who We Are</a>
         </nav>
@@ -53,25 +57,26 @@
     </div>
 
     <!-- Main Nav -->
-    <nav class="sticky top-0 z-50 glass flex justify-between items-center px-8 py-4 border-b border-white/5">
-        <a href="index.php" class="flex items-center gap-3">
+    <nav class="sticky top-0 z-50 glass flex justify-between items-center gap-8 px-8 py-4 border-b border-white/5">
+        <a href="index.php" class="flex items-center gap-3 flex-shrink-0">
             <img src="logo-clear-2026.png" alt="Living Local Logic" class="h-10 w-auto">
-            <span class="text-xl font-bold tracking-tighter uppercase">Living <span class="text-[#c5a059]">Local</span> Logic</span>
+            <span class="text-xl font-bold tracking-tighter uppercase whitespace-nowrap">Living <span class="text-[#c5a059]">Local</span> Logic</span>
         </a>
 
         <!-- Desktop nav -->
-        <div class="hidden md:flex space-x-8 text-[10px] font-bold uppercase tracking-[0.2em]">
+        <div class="hidden xl:flex items-center space-x-8 whitespace-nowrap text-[10px] font-bold uppercase tracking-[0.2em]">
             <a href="index.php#logic" class="hover:text-[#c5a059] transition">The Logic</a>
             <a href="index.php#chef" class="hover:text-[#c5a059] transition">Chef Lee Tak</a>
             <a href="index.php#tracks" class="hover:text-[#c5a059] transition">Syllabus</a>
             <a href="experiences.php" class="hover:text-[#c5a059] transition">Experiences</a>
+            <a href="food-tour.php" class="hover:text-[#c5a059] transition">Food Tour</a>
             <a href="partners.php" class="hover:text-[#c5a059] transition">Partners</a>
             <a href="who-we-are.php" class="hover:text-[#c5a059] transition">Who We Are</a>
             <a href="index.php#apply" class="text-[#c5a059] border border-[#c5a059]/40 px-5 py-1.5 rounded-sm hover:bg-[#c5a059] hover:text-black transition uppercase">Apply Now</a>
         </div>
 
         <!-- Hamburger button -->
-        <button onclick="openMobileMenu()" class="md:hidden text-slate-400 hover:text-white transition">
+        <button onclick="openMobileMenu()" class="xl:hidden text-slate-400 hover:text-white transition">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
