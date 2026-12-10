@@ -1,4 +1,8 @@
-<?php include('header.php'); ?>
+<?php
+$pageTitle = 'Food Tour with Chef Lee Tak | Living Local Logic';
+$pageDescription = 'A full-day Korean food tour with Chef Lee Tak: local markets, a chef-picked restaurant, a hidden local spot and a bamboo forest. Up to 8 guests, hotel pickup and drop-off.';
+include('header.php');
+?>
 
     <style>
         .stop-line { position: absolute; left: 23px; top: 48px; bottom: -24px; width: 1px; background: linear-gradient(to bottom, rgba(197,160,89,0.5), rgba(197,160,89,0.05)); }
