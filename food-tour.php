@@ -15,29 +15,37 @@ include('header.php');
     </style>
 
     <!-- Hero -->
-    <section class="relative flex items-center justify-center text-center px-6 md:px-8 py-24 md:py-32 overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-b from-[#041611] via-[#062218] to-[#041611] z-0"></div>
+    <!-- Hero photo: Busan street food stalls, Unsplash (free under the Unsplash License): https://unsplash.com/photos/WU4QUzfD22k -->
+    <section class="relative flex items-center justify-center text-center px-6 md:px-8 pt-12 pb-14 md:pt-16 md:pb-16 min-h-[68vh] md:min-h-[72vh] overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1748838316813-ca91d01294d8?auto=format&fit=crop&w=1920&q=75"
+             srcset="https://images.unsplash.com/photo-1748838316813-ca91d01294d8?auto=format&fit=crop&w=828&q=70 828w,
+                     https://images.unsplash.com/photo-1748838316813-ca91d01294d8?auto=format&fit=crop&w=1280&q=75 1280w,
+                     https://images.unsplash.com/photo-1748838316813-ca91d01294d8?auto=format&fit=crop&w=1920&q=75 1920w,
+                     https://images.unsplash.com/photo-1748838316813-ca91d01294d8?auto=format&fit=crop&w=2560&q=75 2560w"
+             sizes="100vw" alt="Street food stalls in Busan, South Korea" fetchpriority="high"
+             class="absolute inset-0 w-full h-full object-cover object-[35%_50%] z-0">
+        <div class="absolute inset-0 z-0 bg-gradient-to-b from-[#041611]/80 via-[#041611]/55 to-[#041611]"></div>
+        <div class="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_center,rgba(4,22,17,0.55)_0%,rgba(4,22,17,0)_70%)]"></div>
         <div class="relative z-10 max-w-3xl">
             <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-4">Full-Day Food Tour</p>
-            <h1 class="text-4xl md:text-7xl font-bold mb-6 leading-tight">Eat Korea the way<br class="hidden md:block"> a chef does.</h1>
-            <p class="text-slate-400 font-light text-lg leading-relaxed max-w-xl mx-auto mb-10">One day with Chef Lee Tak: local markets, a restaurant he chose himself, a spot that isn't on any map, and a bamboo forest to walk it all off.</p>
+            <h1 class="text-4xl md:text-7xl font-bold mb-6 leading-tight drop-shadow-lg">Eat Korea the way<br class="hidden md:block"> a chef does.</h1>
+            <p class="text-slate-200 font-light text-lg leading-relaxed max-w-xl mx-auto mb-10 drop-shadow">One day with Chef Lee Tak: local markets, a restaurant he chose himself, a spot that isn't on any map, and a bamboo forest to walk it all off.</p>
 
             <div class="flex flex-wrap justify-center gap-3 mb-10">
-                <span class="text-xs bg-white/5 border border-white/10 rounded-full px-4 py-2 text-slate-300">🕙 10:00 – 17:00</span>
-                <span class="text-xs bg-white/5 border border-white/10 rounded-full px-4 py-2 text-slate-300">👥 Up to 8 guests</span>
-                <span class="text-xs bg-white/5 border border-white/10 rounded-full px-4 py-2 text-slate-300">🚐 Hotel pickup &amp; drop-off</span>
+                <span class="text-xs bg-black/40 backdrop-blur border border-white/15 rounded-full px-4 py-2 text-slate-100">🕙 10:00 – 17:00</span>
+                <span class="text-xs bg-black/40 backdrop-blur border border-white/15 rounded-full px-4 py-2 text-slate-100">👥 Up to 8 guests</span>
+                <span class="text-xs bg-black/40 backdrop-blur border border-white/15 rounded-full px-4 py-2 text-slate-100">🚐 Hotel pickup &amp; drop-off</span>
             </div>
 
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="#book" class="btn-gold px-10 py-4 rounded-full text-base font-bold text-center">Book Your Day →</a>
-                <a href="#day" class="glass px-10 py-4 rounded-full text-base font-bold text-center hover:bg-white/5 transition">See the Day</a>
+                <a href="#day" class="bg-black/40 backdrop-blur border border-white/20 px-10 py-4 rounded-full text-base font-bold text-center hover:bg-black/60 transition">See the Day</a>
             </div>
-            <div class="h-1 w-24 bg-[#c5a059] mx-auto mt-12"></div>
         </div>
     </section>
 
     <!-- Meet your guide -->
-    <section class="py-20 md:py-24 px-6 md:px-8 bg-[#03110d] border-y border-white/5">
+    <section class="py-12 md:py-16 px-6 md:px-8 bg-[#03110d] border-y border-white/5">
         <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 md:gap-20 items-center">
             <div class="relative max-w-md mx-auto md:max-w-none w-full">
                 <img src="chef-portrait.jpg" class="rounded shadow-2xl sepia-effect w-full aspect-[4/5] object-cover" alt="Chef Lee Tak, your food tour guide">
@@ -61,8 +69,8 @@ include('header.php');
     </section>
 
     <!-- The day -->
-    <section id="day" class="py-20 md:py-28 px-6 md:px-8 max-w-4xl mx-auto scroll-mt-24">
-        <div class="text-center mb-16">
+    <section id="day" class="py-12 md:py-16 px-6 md:px-8 max-w-4xl mx-auto scroll-mt-24">
+        <div class="text-center mb-10">
             <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-4">Your Day, Stop by Stop</p>
             <h2 class="text-4xl md:text-5xl font-bold mb-4">From hotel lobby to bamboo forest.</h2>
             <p class="text-slate-400 font-light max-w-xl mx-auto">Four stops, seven hours, and no tourist traps. Wear comfortable shoes and arrive hungry.</p>
@@ -156,7 +164,7 @@ include('header.php');
     </section>
 
     <!-- Tour at a glance + booking -->
-    <section id="book" class="py-20 md:py-24 px-6 md:px-8 bg-[#03110d] border-y border-white/5 scroll-mt-24">
+    <section id="book" class="py-12 md:py-16 px-6 md:px-8 bg-[#03110d] border-y border-white/5 scroll-mt-24">
         <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
 
             <!-- At a glance -->
@@ -209,8 +217,8 @@ include('header.php');
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="py-20 md:py-24 px-6 md:px-8 max-w-3xl mx-auto scroll-mt-24">
-        <div class="text-center mb-12">
+    <section id="faq" class="py-12 md:py-16 px-6 md:px-8 max-w-3xl mx-auto scroll-mt-24">
+        <div class="text-center mb-8">
             <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-4">Good to Know</p>
             <h2 class="text-4xl font-bold">Questions</h2>
         </div>
@@ -252,11 +260,11 @@ include('header.php');
                  Copy one <details> block above to add a new question. -->
         </div>
 
-        <p class="text-center text-slate-500 text-sm mt-8">Have another question? <a href="https://wa.me/message/SSK5Y64OZVAVA1" target="_blank" rel="noopener" class="text-[#c5a059] hover:underline">Just ask us.</a></p>
+        <p class="text-center text-slate-500 text-sm mt-6">Have another question? <a href="https://wa.me/message/SSK5Y64OZVAVA1" target="_blank" rel="noopener" class="text-[#c5a059] hover:underline">Just ask us.</a></p>
     </section>
 
     <!-- Cross-link to the 3-day program -->
-    <section class="pb-24 px-6 md:px-8 max-w-5xl mx-auto">
+    <section class="pb-16 px-6 md:px-8 max-w-5xl mx-auto">
         <div class="glass rounded-2xl p-10 md:p-12 text-center border border-[#c5a059]/20">
             <p class="text-3xl mb-3">🦎</p>
             <h3 class="text-2xl md:text-3xl font-bold mb-3">Want to cook it, not just eat it?</h3>
