@@ -14,6 +14,24 @@
     <!-- Experiences Grid -->
     <section class="pb-24 px-8 max-w-6xl mx-auto">
 
+        <!-- Featured: Food Tour with Chef Lee Tak -->
+        <a href="food-tour.php" class="glass rounded-2xl overflow-hidden border border-[#c5a059]/30 hover:border-[#c5a059]/60 transition grid md:grid-cols-5 mb-8 group">
+            <div class="md:col-span-2 h-64 md:h-auto overflow-hidden">
+                <img src="chef-portrait.jpg" alt="Chef Lee Tak, food tour guide" class="w-full h-full object-cover sepia-effect group-hover:scale-105 transition duration-500">
+            </div>
+            <div class="md:col-span-3 p-8 md:p-10 flex flex-col justify-center">
+                <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-3">New · Full-Day Food Tour</p>
+                <h2 class="text-2xl md:text-3xl font-bold mb-3">Eat Korea the way a chef does</h2>
+                <p class="text-slate-400 font-light leading-relaxed mb-6">A full day with Chef Lee Tak: local markets, a restaurant he chose himself, a hidden local spot and a bamboo forest walk.</p>
+                <div class="flex flex-wrap gap-3 mb-6">
+                    <span class="text-xs bg-white/5 border border-white/10 rounded-full px-3 py-1 text-slate-400">🕙 10:00 – 17:00</span>
+                    <span class="text-xs bg-white/5 border border-white/10 rounded-full px-3 py-1 text-slate-400">👥 Up to 8 guests</span>
+                    <span class="text-xs bg-white/5 border border-white/10 rounded-full px-3 py-1 text-slate-400">🚐 Hotel pickup</span>
+                </div>
+                <span class="text-[#c5a059] font-bold text-sm group-hover:translate-x-1 transition">See the tour →</span>
+            </div>
+        </a>
+
         <!-- Row 1 -->
         <div class="grid md:grid-cols-2 gap-8 mb-8">
 
