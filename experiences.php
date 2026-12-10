@@ -17,7 +17,7 @@
         <!-- Featured: Food Tour with Chef Lee Tak -->
         <a href="food-tour.php" class="glass rounded-2xl overflow-hidden border border-[#c5a059]/30 hover:border-[#c5a059]/60 transition grid md:grid-cols-5 mb-8 group">
             <div class="md:col-span-2 h-64 md:h-auto overflow-hidden">
-                <img src="chef-portrait.jpg" alt="Chef Lee Tak, food tour guide" class="w-full h-full object-cover sepia-effect group-hover:scale-105 transition duration-500">
+                <img src="chef-portrait.jpg" alt="Chef Lee Tak, food tour guide" class="w-full h-full object-cover object-top sepia-effect group-hover:scale-105 transition duration-500">
             </div>
             <div class="md:col-span-3 p-8 md:p-10 flex flex-col justify-center">
                 <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-3">New · Full-Day Food Tour</p>
