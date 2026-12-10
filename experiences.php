@@ -1,7 +1,7 @@
 <?php include('header.php'); ?>
 
     <!-- Hero -->
-    <section class="relative flex items-center justify-center text-center px-8 py-32 overflow-hidden">
+    <section class="relative flex items-center justify-center text-center px-8 pt-16 pb-10 md:pt-20 md:pb-12 overflow-hidden">
         <div class="absolute inset-0 bg-gradient-to-b from-[#041611] via-[#062218] to-[#041611] z-0"></div>
         <div class="relative z-10 max-w-3xl">
             <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-4">With Duri</p>
