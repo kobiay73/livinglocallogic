@@ -94,8 +94,8 @@ include('header.php');
                 <div class="stop-line"></div>
                 <div class="flex-shrink-0 w-12 h-12 rounded-full glass border border-[#c5a059]/40 flex items-center justify-center text-lg relative z-10">🏪</div>
                 <div class="glass rounded-2xl overflow-hidden flex-1 md:flex">
-                    <div class="h-72 md:h-auto md:w-2/5 md:min-h-[340px] flex-shrink-0">
-                        <img src="chef-tak-market.jpg" alt="Chef Lee Tak buying from a vendor at a local market stall" loading="lazy" class="w-full h-full object-cover object-[50%_30%]">
+                    <div class="h-72 sm:h-96 md:h-auto md:w-2/5 md:min-h-[340px] flex-shrink-0">
+                        <img src="chef-tak-market.jpg" alt="Chef Lee Tak buying from a vendor at a local market stall" loading="lazy" class="w-full h-full object-cover object-[50%_12%]">
                     </div>
                     <div class="p-6 md:p-8 flex flex-col justify-center">
                     <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-2">Stop 1 · Morning</p>
