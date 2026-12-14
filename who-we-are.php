@@ -1,4 +1,8 @@
-<?php include('header.php'); ?>
+<?php
+$pageTitle = 'Who We Are | Living Local Logic';
+$pageDescription = 'Meet Living Local Logic: DURI, our curious salamander guide, and head chef Lee Tak, President of the Korean Professional Culinary Education Association (KPCEA).';
+include('header.php');
+?>
 
     <!-- Hero -->
     <section class="relative flex items-center justify-center text-center px-8 py-32 overflow-hidden">
@@ -34,7 +38,7 @@
         </div>
 
         <!-- Second part -->
-        <div class="grid md:grid-cols-2 gap-20 items-center mb-24">
+        <div class="grid md:grid-cols-2 gap-20 items-center">
             <div class="space-y-6 order-2 md:order-1">
                 <h2 class="text-4xl font-bold leading-tight">Today, Duri is no longer hiding.</h2>
                 <p class="text-slate-400 font-light leading-relaxed text-lg">He is ready to explore. With wide eyes and an adventurous spirit, he travels through Korea to discover colorful streets, traditional culture, and delicious food.</p>
@@ -67,13 +71,46 @@
             </div>
         </div>
 
+    </section>
+
+    <!-- Head Chef (moved from the homepage) -->
+    <section id="chef" class="py-24 px-6 md:px-8 mb-16 scroll-mt-24 bg-[#03110d] border-y border-white/5">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <img src="chef-portrait.jpg" class="rounded shadow-2xl sepia-effect w-full aspect-[4/5] object-cover" alt="Chef Lee Tak">
+                <div class="absolute -bottom-6 -right-6 glass p-6 rounded-lg hidden md:block text-center">
+                    <p class="text-xs font-bold text-[#c5a059] uppercase tracking-widest mb-1">Head Chef</p>
+                    <p class="text-2xl italic chef-name">Chef Lee Tak</p>
+                </div>
+            </div>
+            <div class="space-y-8">
+                <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase">Meet Our Head Chef</p>
+                <h2 class="text-4xl md:text-5xl leading-tight">From the military kitchen to the Korean table.</h2>
+                <p class="text-slate-400 font-light text-xl leading-relaxed">Two years cooking for the Korean military. Then three restaurants of his own, built from the ground up. But the food that stayed with him was never from a restaurant — it was his mother's kitchen. Seasonal vegetables, kimchi, the kind of food that gets made when there's something worth celebrating.</p>
+                <div class="space-y-6 text-sm text-slate-300">
+                    <p><span class="text-[#c5a059] font-bold uppercase tracking-tighter mr-2">01.</span> <span class="font-bold">The Military Foundation:</span> Discipline, consistency, feeding people at scale.</p>
+                    <p><span class="text-[#c5a059] font-bold uppercase tracking-tighter mr-2">02.</span> <span class="font-bold">The Restaurant Years:</span> Three self-run concepts, built from the ground up.</p>
+                    <p><span class="text-[#c5a059] font-bold uppercase tracking-tighter mr-2">03.</span> <span class="font-bold">The Real Education:</span> Watching his mother cook — seasonally, traditionally, the way it's always been done.</p>
+                </div>
+                <!-- KPCEA: the logo shows automatically once kpcea-logo.png is uploaded to the repo root -->
+                <div class="glass rounded-xl p-6 flex items-center gap-5 border border-[#c5a059]/30">
+<?php if (file_exists(__DIR__ . '/kpcea-logo.png')): ?>
+                    <img src="kpcea-logo.png" alt="Korean Professional Culinary Education Association (KPCEA) logo" class="h-16 w-16 object-contain flex-shrink-0">
+<?php endif; ?>
+                    <p class="text-slate-300 leading-relaxed">Chef Lee Tak is President of the <span class="text-white font-semibold">Korean Professional Culinary Education Association (KPCEA)</span>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-16 px-8 max-w-6xl mx-auto">
         <!-- Call to adventure -->
         <div class="glass rounded-2xl p-12 md:p-16 text-center border border-[#c5a059]/20">
             <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-4">Come Adventure With DURI</p>
             <h2 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">The best journeys begin<br>with curiosity.</h2>
-            <p class="text-slate-400 font-light text-lg leading-relaxed max-w-2xl mx-auto mb-10">Follow Duri through Yangsan's culture and cuisine — one playful discovery at a time. Learn, taste, and explore with a guide who knows that the best journeys begin with curiosity and end with happy bellies.</p>
+            <p class="text-slate-400 font-light text-lg leading-relaxed max-w-2xl mx-auto mb-10">Follow Duri through Busan's culture and cuisine — one playful discovery at a time. Learn, taste, and explore with a guide who knows that the best journeys begin with curiosity and end with happy bellies.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="index.php#apply" class="btn-gold px-10 py-4 rounded-full text-base font-bold text-center">Join the Next Cohort →</a>
+                <a href="experiences.php" class="btn-gold px-10 py-4 rounded-full text-base font-bold text-center">Explore Our Experiences →</a>
                 <a href="partners.php" class="glass px-10 py-4 rounded-full text-base font-bold text-center hover:bg-white/5 transition">Meet Our Partners</a>
             </div>
         </div>
