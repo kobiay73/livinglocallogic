@@ -96,6 +96,12 @@
                 </div>
             </div>
 
+            <!-- Footer links -->
+            <div class="flex justify-center gap-6 text-xs text-slate-500 mt-8">
+                <a href="partners.php" class="hover:text-[#c5a059] transition">Our Partners</a>
+                <a href="privacy-policy.html" class="hover:text-[#c5a059] transition">Privacy Policy</a>
+            </div>
+
             <!-- Copyright -->
             <div class="text-center text-[10px] text-slate-600 uppercase tracking-widest mt-8">
                 &copy; 2026 Living Local Logic | Busan, South Korea

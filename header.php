@@ -43,16 +43,12 @@
             <span class="text-sm font-bold tracking-tighter uppercase">Living <span class="text-[#c5a059]">Local</span> Logic</span>
         </a>
         <nav class="flex flex-col gap-6 text-sm font-bold uppercase tracking-widest">
-            <a href="index.php#logic" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">The Logic</a>
-            <a href="index.php#chef" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Chef Lee Tak</a>
-            <a href="index.php#tracks" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Syllabus</a>
-            <a href="experiences.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Experiences</a>
-            <a href="food-tour.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Food Tour</a>
-            <a href="partners.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Partners</a>
+            <a href="index.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Home</a>
             <a href="who-we-are.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Who We Are</a>
+            <a href="experiences.php" onclick="closeMobileMenu()" class="hover:text-[#c5a059] transition">Experiences</a>
         </nav>
         <div class="mt-auto">
-            <a href="index.php#apply" onclick="closeMobileMenu()" class="btn-gold block text-center py-4 rounded-full text-sm font-bold uppercase tracking-widest">Apply Now</a>
+            <a href="experiences.php" onclick="closeMobileMenu()" class="btn-gold block text-center py-4 rounded-full text-sm font-bold uppercase tracking-widest">Book an Experience</a>
         </div>
     </div>
 
@@ -64,19 +60,15 @@
         </a>
 
         <!-- Desktop nav -->
-        <div class="hidden xl:flex items-center space-x-8 whitespace-nowrap text-[10px] font-bold uppercase tracking-[0.2em]">
-            <a href="index.php#logic" class="hover:text-[#c5a059] transition">The Logic</a>
-            <a href="index.php#chef" class="hover:text-[#c5a059] transition">Chef Lee Tak</a>
-            <a href="index.php#tracks" class="hover:text-[#c5a059] transition">Syllabus</a>
-            <a href="experiences.php" class="hover:text-[#c5a059] transition">Experiences</a>
-            <a href="food-tour.php" class="hover:text-[#c5a059] transition">Food Tour</a>
-            <a href="partners.php" class="hover:text-[#c5a059] transition">Partners</a>
+        <div class="hidden md:flex items-center space-x-8 whitespace-nowrap text-[10px] font-bold uppercase tracking-[0.2em]">
+            <a href="index.php" class="hover:text-[#c5a059] transition">Home</a>
             <a href="who-we-are.php" class="hover:text-[#c5a059] transition">Who We Are</a>
-            <a href="index.php#apply" class="text-[#c5a059] border border-[#c5a059]/40 px-5 py-1.5 rounded-sm hover:bg-[#c5a059] hover:text-black transition uppercase">Apply Now</a>
+            <a href="experiences.php" class="hover:text-[#c5a059] transition">Experiences</a>
+            <a href="experiences.php" class="text-[#c5a059] border border-[#c5a059]/40 px-5 py-1.5 rounded-sm hover:bg-[#c5a059] hover:text-black transition uppercase">Book an Experience</a>
         </div>
 
         <!-- Hamburger button -->
-        <button onclick="openMobileMenu()" class="xl:hidden text-slate-400 hover:text-white transition">
+        <button onclick="openMobileMenu()" class="md:hidden text-slate-400 hover:text-white transition">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
