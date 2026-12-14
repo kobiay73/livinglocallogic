@@ -93,9 +93,11 @@ include('header.php');
                     <p><span class="text-[#c5a059] font-bold uppercase tracking-tighter mr-2">03.</span> <span class="font-bold">The Real Education:</span> Watching his mother cook — seasonally, traditionally, the way it's always been done.</p>
                 </div>
                 <!-- KPCEA: the logo shows automatically once kpcea-logo.png is uploaded to the repo root -->
-                <div class="glass rounded-xl p-6 flex items-center gap-5 border border-[#c5a059]/30">
+                <div class="glass rounded-xl p-6 border border-[#c5a059]/30">
 <?php if (file_exists(__DIR__ . '/kpcea-logo.png')): ?>
-                    <img src="kpcea-logo.png" alt="Korean Professional Culinary Education Association (KPCEA) logo" class="h-16 w-16 object-contain flex-shrink-0">
+                    <div class="bg-white rounded-lg px-6 py-5 mb-5 flex justify-center">
+                        <img src="kpcea-logo.png" alt="Korean Professional Culinary Education Association (KPCEA) logo" class="h-32 md:h-40 w-auto object-contain">
+                    </div>
 <?php endif; ?>
                     <p class="text-slate-300 leading-relaxed">Chef Lee Tak is President of the <span class="text-white font-semibold">Korean Professional Culinary Education Association (KPCEA)</span>.</p>
                 </div>
