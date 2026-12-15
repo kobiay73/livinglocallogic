@@ -58,7 +58,7 @@ include('header.php');
                     <span class="text-2xl">🍜</span>
                     <div>
                         <p class="font-bold mb-1">Every Dish Tells a Story</p>
-                        <p class="text-slate-400 text-sm font-light">Food is never just food — it carries history, memory, and meaning.</p>
+                        <p class="text-slate-400 text-sm font-light">Food is never just food - it carries history, memory, and meaning.</p>
                     </div>
                 </div>
                 <div class="glass rounded-xl p-6 flex items-start gap-4">
@@ -86,11 +86,11 @@ include('header.php');
             <div class="space-y-8">
                 <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase">Meet Our Head Chef</p>
                 <h2 class="text-4xl md:text-5xl leading-tight">From the military kitchen to the Korean table.</h2>
-                <p class="text-slate-400 font-light text-xl leading-relaxed">Two years cooking for the Korean military. Then three restaurants of his own, built from the ground up. But the food that stayed with him was never from a restaurant — it was his mother's kitchen. Seasonal vegetables, kimchi, the kind of food that gets made when there's something worth celebrating.</p>
+                <p class="text-slate-400 font-light text-xl leading-relaxed">Two years cooking for the Korean military. Then three restaurants of his own, built from the ground up. But the food that stayed with him was never from a restaurant - it was his mother's kitchen. Seasonal vegetables, kimchi, the kind of food that gets made when there's something worth celebrating.</p>
                 <div class="space-y-6 text-sm text-slate-300">
                     <p><span class="text-[#c5a059] font-bold uppercase tracking-tighter mr-2">01.</span> <span class="font-bold">The Military Foundation:</span> Discipline, consistency, feeding people at scale.</p>
                     <p><span class="text-[#c5a059] font-bold uppercase tracking-tighter mr-2">02.</span> <span class="font-bold">The Restaurant Years:</span> Three self-run concepts, built from the ground up.</p>
-                    <p><span class="text-[#c5a059] font-bold uppercase tracking-tighter mr-2">03.</span> <span class="font-bold">The Real Education:</span> Watching his mother cook — seasonally, traditionally, the way it's always been done.</p>
+                    <p><span class="text-[#c5a059] font-bold uppercase tracking-tighter mr-2">03.</span> <span class="font-bold">The Real Education:</span> Watching his mother cook - seasonally, traditionally, the way it's always been done.</p>
                 </div>
                 <!-- KPCEA: the logo shows automatically once kpcea-logo.png is uploaded to the repo root -->
                 <div class="glass rounded-xl p-6 border border-[#c5a059]/30">
@@ -110,7 +110,7 @@ include('header.php');
         <div class="glass rounded-2xl p-12 md:p-16 text-center border border-[#c5a059]/20">
             <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-4">Come Adventure With DURI</p>
             <h2 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">The best journeys begin<br>with curiosity.</h2>
-            <p class="text-slate-400 font-light text-lg leading-relaxed max-w-2xl mx-auto mb-10">Follow Duri through Busan's culture and cuisine — one playful discovery at a time. Learn, taste, and explore with a guide who knows that the best journeys begin with curiosity and end with happy bellies.</p>
+            <p class="text-slate-400 font-light text-lg leading-relaxed max-w-2xl mx-auto mb-10">Follow Duri through Busan's culture and cuisine - one playful discovery at a time. Learn, taste, and explore with a guide who knows that the best journeys begin with curiosity and end with happy bellies.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="experiences.php" class="btn-gold px-10 py-4 rounded-full text-base font-bold text-center">Explore Our Experiences →</a>
                 <a href="partners.php" class="glass px-10 py-4 rounded-full text-base font-bold text-center hover:bg-white/5 transition">Meet Our Partners</a>

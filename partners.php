@@ -10,7 +10,7 @@
             <div class="h-1 w-24 bg-[#c5a059] mx-auto mt-8"></div>
         </div>
 
-        <!-- Korea Tourism Organization — Featured -->
+        <!-- Korea Tourism Organization - Featured -->
         <div class="glass rounded-2xl p-10 mb-12 flex flex-col md:flex-row items-center gap-10 border border-[#c5a059]/20">
             <div class="flex-shrink-0 bg-white rounded-xl p-6 flex items-center justify-center" style="min-width:160px; min-height:100px;">
                 <img src="partner-kto.png" alt="Korea Tourism Organization" class="h-16 w-auto object-contain">
@@ -20,7 +20,7 @@
                     <span class="text-[#c5a059] text-xs font-bold tracking-widest uppercase">Official Member</span>
                 </div>
                 <h2 class="text-2xl font-bold mb-2">Korea Tourism Organization</h2>
-                <p class="text-slate-400 font-light leading-relaxed">Living Local Logic is a proud member of the Korea Tourism Organization — the official national tourism agency of the Republic of Korea. Our programs are recognized as authentic cultural tourism experiences.</p>
+                <p class="text-slate-400 font-light leading-relaxed">Living Local Logic is a proud member of the Korea Tourism Organization - the official national tourism agency of the Republic of Korea. Our programs are recognized as authentic cultural tourism experiences.</p>
             </div>
         </div>
 
@@ -33,7 +33,7 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2">Grandma's Secret Garden</h3>
                 <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-3">Agricultural Experience</p>
-                <p class="text-slate-400 text-sm font-light leading-relaxed">A working farm located in Yangsan, South Korea — where participants harvest seasonal vegetables and connect with Korean traditional farming practices.</p>
+                <p class="text-slate-400 text-sm font-light leading-relaxed">A working farm located in Yangsan, South Korea - where participants harvest seasonal vegetables and connect with Korean traditional farming practices.</p>
             </div>
 
             <div class="glass rounded-xl p-8 text-center hover:border-[#c5a059]/30 border border-white/5 transition group">
@@ -42,7 +42,7 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2">The Innovators in Korea</h3>
                 <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-3">Living Local Exchange</p>
-                <p class="text-slate-400 text-sm font-light leading-relaxed">A dynamic community connecting global innovators with Korea's most vibrant cities — Seoul, Busan, and beyond. Empowering cross-cultural exchange through shared experiences.</p>
+                <p class="text-slate-400 text-sm font-light leading-relaxed">A dynamic community connecting global innovators with Korea's most vibrant cities - Seoul, Busan, and beyond. Empowering cross-cultural exchange through shared experiences.</p>
             </div>
 
             <div class="glass rounded-xl p-8 text-center hover:border-[#c5a059]/30 border border-white/5 transition group">
@@ -51,7 +51,7 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2">DANONARI</h3>
                 <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-3">The Master of Korean Food</p>
-                <p class="text-slate-400 text-sm font-light leading-relaxed">Specialists in premium aged salmon sujak — a refined Korean culinary tradition. Their craft and expertise in Korean fermentation and preservation is unmatched.</p>
+                <p class="text-slate-400 text-sm font-light leading-relaxed">Specialists in premium aged salmon sujak - a refined Korean culinary tradition. Their craft and expertise in Korean fermentation and preservation is unmatched.</p>
             </div>
 
             <div class="glass rounded-xl p-8 text-center hover:border-[#c5a059]/30 border border-white/5 transition group">
@@ -60,7 +60,7 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2">Musimsa Temple</h3>
                 <p class="text-[#c5a059] text-xs font-bold tracking-widest uppercase mb-3">The Zen Master</p>
-                <p class="text-slate-400 text-sm font-light leading-relaxed">A place of stillness and tradition. Musimsa brings the spiritual dimension of Korean culture into our programs — grounding the experience in mindfulness and heritage.</p>
+                <p class="text-slate-400 text-sm font-light leading-relaxed">A place of stillness and tradition. Musimsa brings the spiritual dimension of Korean culture into our programs - grounding the experience in mindfulness and heritage.</p>
             </div>
 
             <div class="glass rounded-xl p-8 text-center hover:border-[#c5a059]/30 border border-white/5 transition group">

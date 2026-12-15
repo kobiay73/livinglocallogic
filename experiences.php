@@ -3,7 +3,7 @@ $pageTitle = 'Experiences | Living Local Logic';
 $pageDescription = 'Korean food experiences with Chef Lee Tak: The Busan Foodie Experience at Gijang Seafood Market, hands-on Korean cooking workshops in Busan, and Korean cooking workshops for restaurants abroad.';
 
 // ---------------------------------------------------------------
-// BOOKING LINKS — edit here only.
+// BOOKING LINKS - edit here only.
 // Put each experience's own listing URL in when it is live.
 // Leave a value empty ('') to hide that button (e.g. Klook until approved).
 // ---------------------------------------------------------------
